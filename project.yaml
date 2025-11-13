@@ -1,0 +1,9 @@
+project:
+  name: punycode
+  description: Punycode encoder / decoder
+  group: io.jstuff
+  version: '1.0'
+  package: io.jstuff.util
+  language: java
+  date: 2025-11-13
+
